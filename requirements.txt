@@ -1,0 +1,11 @@
+inference-sdk
+easyocr
+opencv-python-headless
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+chromadb
+pypdf
+duckduckgo-search
+requests
